@@ -1,0 +1,19 @@
+# Build output
+target/
+bin/
+
+# IDE files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# Test output
+test-output/
+screenshots/
+
+# OS files
+.DS_Store
+Thumbs.db
